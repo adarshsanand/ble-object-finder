@@ -11,6 +11,9 @@ the room and announces it by voice.
 - data: RSSI logs (CSV)
 - docs: survey, diagram, report
 
+## Simulation
+![SIMULATION](data/simulation.png)
+
 ## Team
 - Firmware:
 - Hub software:
