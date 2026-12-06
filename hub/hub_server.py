@@ -6,7 +6,7 @@ Anchors POST JSON to  http://<laptop-ip>:5000/reading
 Ask:   http://localhost:5000/where?tag=KEYS   (or run ask.py)
 """
 import queue
-import threading
+import threading  
 
 import pyttsx3
 from flask import Flask, jsonify, request

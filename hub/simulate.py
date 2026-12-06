@@ -4,7 +4,7 @@ Tests the moving average + hysteresis logic before the ESP32 boards arrive.
 Put this file in hub/ and run:  python simulate.py
 It prints how often each method flips rooms and saves a graph to data/.
 """
-import math
+import math 
 import os
 import random
 from collections import deque
